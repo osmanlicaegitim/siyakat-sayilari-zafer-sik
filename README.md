@@ -26,6 +26,11 @@ Bu beceri (skill), yapay zekâ modellerinin arşiv belgelerini okurken düşebil
 - **Arşiv Usulü İnce Çizgiyle Bitiştirilmiş Simülasyon:**
   ![125.125 Bitişik](assets/tablo/ornek_125125_bitisik.png)
 
+### Arşivde Yazım Eğikliği Varyantları (`2 ↔ 8` ve `60 ↔ 80`)
+Gerçek arşiv belgelerinde hızlı ve eğik yazım sebebiyle **`2`** (*isnân*) `8`'e, keşîde altında basık yazılan **`60`** (*sittûn*) ise `80`'e benzeyebilir. Gerçek belge kesitleriyle hazırlanan karşılaştırma levhası ve `335.765 + 4.767 = 340.532` yekûn sağlaması beceriye dâhil edilmiştir:
+
+![Arşivde Yazım Eğikliği Varyantları](assets/tablo/egik-yazim-varyantlari.png)
+
 ---
 
 ## 📊 Siyakat Rakamları Referans Levhaları

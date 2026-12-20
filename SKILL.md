@@ -12,7 +12,7 @@ description: >-
 license: Tüm hakları mahfuzdur. Ayrıntı için README.md / LICENSE.md
 metadata:
   author: Zafer Şık (Osmanlıca Akademi)
-  version: "1.0.0"
+  version: "1.1.0"
   language: tr
 ---
 
@@ -32,6 +32,8 @@ Claude, Grok ve benzeri modellerle aynı şekilde kullanılabilir.
 | `references/isaret-katalogu.md` | 101 işaretin görselli kataloğu |
 | `assets/tablo/siyakat-tablosu-temel.png` | 1 – 900.000 arası bütün temel işaretlerin etiketli tablosu (görsel karşılaştırma için) |
 | `assets/tablo/siyakat-tablosu-buyuk.png` | Milyon ve üstü (bitişik) formlar, merre mie elf, 4 varyantı |
+| `assets/tablo/egik-yazim-varyantlari.png` | Arşivde yazım eğikliği varyantları: `2 ↔ 8` ve `60 ↔ 80` gerçek belge karşılaştırması |
+| `assets/arsiv-varyantlari/*.png` | Gerçek arşiv belgelerinden kesilmiş eğik/kısa el yazısı varyantları (`2`, `60`) |
 | `assets/sayilar/*.png` | Uygulamanın tek tek işaret görselleri (`<değer>.png`) |
 | `data/isaretler.json` | İşaret kataloğu (değer, sınıf, Arapça kaynak kelime, görev, bileşim) |
 | `data/ornekler.json` / `.csv` | Orijinal Dart algoritmasından üretilmiş 1524 altın örnek |
@@ -85,6 +87,7 @@ Kod çalıştırılamıyorsa kuralları `references/algoritma.md` ile elle uygul
 - Dizi gösterirken yönü her zaman belirtin ("sağdan sola: 100 + 5 + 20").
 - **Bağlantı çizgisini rakam saymayın.** Özellikle `6` (kısa yatay çizgi) ve `1` (elif benzeri dik çizgi)
   bağlantı/kuyruk izleriyle karışır; grup içi sıra kuralı (YÜZ→BİR→ON) ile denetleyin.
+- **Yazım eğikliği varyantlarını unutmayın:** Eğik arşiv el yazısında `2` (*isnân*) `8` (*semâniye*) ile (`8`'de sola taşan alt kuyruk vardır, `2`'de yoktur), sıkışık/kısa yazılan `60` (*sittûn*) ise `80` (*semânûn*) ile (`60`'ta üst-sol yatay kol uzundur) karışabilir. `minhâ + el-bâkî = ana sayı` veya `yekûn` toplamında küçük bir fark çıktığında mutlaka `2 ↔ 8` ve `60 ↔ 80` sağlaması yapın.
 - Emin olmadığınız işareti uydurmayın: `?` ile işaretleyin, olası değerleri ve güven düzeyini yazın.
 - Defterlerde **yekûn (toplam)** satırı, Hint-Arap rakamlı şerhler, birim (akçe, kuruş, para, nefer, hâne, kile, dönüm)
   ve bağlam okuma doğrulamasında kullanılmalıdır.

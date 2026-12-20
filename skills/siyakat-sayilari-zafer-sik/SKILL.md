@@ -12,7 +12,7 @@ description: >-
 license: Tüm hakları mahfuzdur. Ayrıntı için README.md / LICENSE.md
 metadata:
   author: Zafer Şık (Osmanlıca Akademi)
-  version: "1.0.0"
+  version: "1.1.0"
   language: tr
 ---
 
@@ -32,6 +32,8 @@ Bu beceri (skill), Osmanlı arşivlerinde kullanılan **siyakat rakamlarını** 
 | `../../assets/tablo/siyakat-tablosu-temel.png` | 1 – 900.000 arası bütün temel işaretlerin etiketli tablosu (görsel karşılaştırma için) |
 | `../../assets/tablo/siyakat-tablosu-buyuk.png` | Milyon ve üstü (bitişik) formlar, merre mie elf, 4 varyantı |
 | `../../assets/tablo/bitisik-ornekler.png` | Müstakil (uygulama) ➔ bitişik (arşiv) karşılaştırma levhası |
+| `../../assets/tablo/egik-yazim-varyantlari.png` | Arşivde yazım eğikliği varyantları: `2 ↔ 8` ve `60 ↔ 80` karşılaştırması |
+| `../../assets/arsiv-varyantlari/*.png` | Gerçek arşiv belgelerinden kesilmiş eğik/kısa el yazısı varyantları (`2`, `60`) |
 | `../../assets/sayilar/*.png` | Uygulamanın tek tek işaret görselleri (`<değer>.png`) |
 | `../../data/isaretler.json` | İşaret kataloğu (değer, sınıf, Arapça kaynak kelime, görev, bileşim) |
 | `../../data/ornekler.json` / `.csv` | Orijinal Dart algoritmasından üretilmiş 1524 altın örnek |
@@ -76,5 +78,6 @@ Bu beceri (skill), Osmanlı arşivlerinde kullanılan **siyakat rakamlarını** 
 ## Kesin uyulacak ilkeler
 - Dizi gösterirken yönü her zaman belirtin ("sağdan sola: 100 + 5 + 20").
 - **Bağlantı çizgisini rakam saymayın.** Özellikle `6` (kısa yatay çizgi) ve `1` (dik çizgi) bağlantı/kuyruk izleriyle karışır; grup içi sıra kuralı (`YÜZ → BİR → ON`) ile denetleyin.
+- **Yazım eğikliği varyantlarını unutmayın:** Eğik arşiv el yazısında `2` (*isnân*) `8` (*semâniye*) ile (`8`'de sola taşan alt kuyruk vardır, `2`'de yoktur), sıkışık/kısa yazılan `60` (*sittûn*) ise `80` (*semânûn*) ile (`60`'ta üst-sol yatay kol uzundur) karışabilir. `minhâ + el-bâkî = ana sayı` veya `yekûn` toplamında küçük bir fark çıktığında mutlaka `2 ↔ 8` ve `60 ↔ 80` sağlaması yapın.
 - Emin olmadığınız işareti uydurmayın: `?` ile işaretleyin, olası değerleri ve güven düzeyini yazın.
 - Kaynak gösterirken: *Zafer Şık, "Siyakat Sayıları" (Osmanlıca Akademi).*

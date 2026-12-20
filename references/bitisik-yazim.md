@@ -75,6 +75,19 @@ Bazı siyakat işaretleri müstakil hâlde bile iki alt bileşenden oluşur:
 - Uygulamanın algoritmasında `101.000` sayısı `100 + 1000` **değildir** (çünkü `100 + elf` = `100.000` olur!).
 - Kâtip bunu `100 + 1 + 1000` (`mie + vâhid + elf`) olarak yazar ve çoğu zaman `1` ile `1000`'i alttan ince bir çizgiyle bitiştirir. Ortadaki `1` dikmesini atlamayın.
 
+### Tuzak 6: Yazım Eğikliğinde `2` (*isnân*) ile `8` (*semâniye*) Karışıklığı
+Arşiv belgelerinde hızlı ve eğik yazılan **`2`** (*isnân*), iki dikey kolu yukarı uzayıp daraldığında ilk bakışta **`8`** (*semâniye*) gibi görünebilir (gerçek arşiv örneği: `340.532` sayısındaki `2`).
+- **Ayırt etme kuralı:** Standart **`8`** (`لل`) işaretinin **sol alt tabanında sola doğru uzanan belirgin bir yatay kuyruk (`ـلل`)** bulunur. Eğik yazılmış **`2`** ise kolları uzasa bile **sola taşan alt kuyruğu olmayan** kapalı tabanlı bir `U/V` çanağıdır.
+- **Kesin sağlama:** Muhasebe kaydında `minhâ + el-bâkî = ana sayı` (yekûn) toplamında birler basamağında `6` fark (`8 - 2 = 6`) çıkıyorsa hemen `2 ↔ 8` kontrolü yapın.
+
+### Tuzak 7: Yazım Eğikliğinde ve Sıkışık Satırda `60` (*sittûn*) ile `80` (*semânûn*) Karışıklığı
+Uygulamada **`60`** (`60.png`) yüksek ve geniş bir `ح` harfi görünümündedir. Ancak gerçek arşiv belgelerinde (özellikle keşîde çizgisi altında sıkışık veya eğik yazıldığında) `60`'ın gövdesi dikey olarak basılır ve sağa uzanan alt kolu kısalır; bu hâliyle **`80`** (*semânûn*) işaretine çok benzer (gerçek arşiv örnekleri: `335.765` ve `4.767` sayılarındaki `60`).
+- **Ayırt etme kuralı:** Kısa/eğik arşiv **`60`** işaretinde **üst-sol yatay çizgi sola doğru belirgin biçimde uzun** çıkar ve keskin bir köşeyle aşağı-sağa kırılır (`ح` başı korunur). **`80`** (*semânûn*) ise üst-sol çıkıntısı çok kısa, gövdesi daha dik ve yuvarlak bir `U` çanağıdır.
+- **Kesin sağlama:** Yekûn sağlamasında onlar basamağında `20` veya `40` fark (`80 - 60 = 20`) görülüyorsa `60 ↔ 80` eğik yazım varyantını mutlaka sınayın.
+
+![Arşivde Yazım Eğikliği Varyantları: 2 ↔ 8 ve 60 ↔ 80](../assets/tablo/egik-yazim-varyantlari.png)
+*(Tekil kesitler: `assets/arsiv-varyantlari/2_arsiv_egik.png`, `60_arsiv_kisa_1.png`, `60_arsiv_kisa_2.png`)*
+
 ---
 
 ## 4. Adım Adım Bölütleme (Segmentasyon) Algoritması

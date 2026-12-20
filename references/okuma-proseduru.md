@@ -47,9 +47,10 @@ Python (Pillow / OpenCV) çalıştırabiliyorsanız, görüntüyü tam sayfa üz
    - Aynı basamak sınıfından iki işaret üst üste geldi mi?
    - `kanonik_mi` değeri `true` mu?
 2. **Yekûn (Toplam) Sağlaması — Altın Standart:**
-   Defter sayfasında birden fazla kalem ve altta bir **yekûn / cem'an (toplam)** satırı varsa, bütün kalemleri ayrı ayrı çözüp toplayın!
-   - Toplam, yekûn satırındaki siyakat sayısıyla birebir tutuyorsa okumanız **kesin doğrulanmıştır**.
-   - Arada fark varsa, farkın büyüklüğü (`ör. 200`, `3.000`, `10.000`) hangi basamakta hangi iki benzer işaretin (`ör. 300 ↔ 500`, `4000 ↔ 7000`) karıştığını matematiksel olarak doğrudan ortaya çıkarır!
+   Defter sayfasında birden fazla kalem ve altta bir **yekûn / cem'an (toplam)** ya da **ana meblağ = `منها` (*minhâ*) + `الباقي` (*el-bâkî*)** düzeni varsa, bütün kalemleri ayrı ayrı çözüp toplayın!
+   - Toplam, yekûn veya ana meblağla birebir tutuyorsa okumanız **kesin doğrulanmıştır**.
+   - Arada fark varsa, farkın büyüklüğü hangi basamakta hangi iki benzer işaretin (`2 ↔ 8`, `60 ↔ 80`, `300 ↔ 500`, `4000 ↔ 7000`) karıştığını matematiksel olarak doğrudan ortaya çıkarır!
+   - **Gerçek Arşiv Örneği:** Bir kayıtta ana meblağ ilk bakışta `340.538`, `minhâ` kalemi `335.785`, `el-bâkî` kalemi `4.787` okunursa toplam `340.572` eder ve `34` fark çıkar. Yazım eğikliği kuralları (`2 ↔ 8` ve `60 ↔ 80`) uygulandığında doğru okuma **`335.765 + 4.767 = 340.532`** olarak **sıfır farkla** kesinleşir!
 3. **Kîse / Kuruş / Akçe Çarpan Sağlaması:**
    Belgede aynı meblağ hem `kîse` hem `kuruş` (1 kîse = 500 kuruş vb. döneme göre) veya kenar şerhinde normal **Hint-Arap rakamlarıyla (`١٢٥١٢٥`)** yazılmışsa çapraz kontrol yapın.
 

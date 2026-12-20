@@ -6,8 +6,9 @@
 > 1. `assets/tablo/siyakat-tablosu-temel.png`
 > 2. `assets/tablo/siyakat-tablosu-buyuk.png`
 > 3. `assets/tablo/bitisik-ornekler.png`
-> 4. `data/isaretler.json`
-> 5. `scripts/siyakat.py` *(kod çalıştırma / Code Interpreter açıksa)*
+> 4. `assets/tablo/egik-yazim-varyantlari.png`
+> 5. `data/isaretler.json`
+> 6. `scripts/siyakat.py` *(kod çalıştırma / Code Interpreter açıksa)*
 
 ---
 
@@ -47,6 +48,7 @@ Bir arşiv görüntüsünü okurken şu 5 bölütleme (segmentasyon) kuralını 
 3. **İki parçalı tek işareti bölme:** `20` (`20.png`) ve `20.000` (`20000.png`) sağda küçük `ع/ء` başı ve solda uzun çanaktan oluşur; bunu `10 + 60` gibi iki ayrı onluk olarak okuma (bir grupta iki ONLAR rakamı bulunamaz!).
 4. **Bitişik büyük formları tanı:** Arşivde `10 + merre mie elf` (`1.000.000`), `20 + merre mie elf` (`2.000.000`), `100 + merre mie elf` (`10.000.000`) tek bir bitişik kalem hareketiyle yazılabilir (`bitisik-ornekler.png` ve `siyakat-tablosu-buyuk.png` tablolarına bak).
 5. **Sol uçtaki bitiş keşîdesini rakam sayma:** Sayının en solundaki uzun yatay kuyruk, sonradan rakam eklenmesini önleyen bitiş uzatmasıdır.
+6. **Yazım eğikliğinde `2 ↔ 8` ve `60 ↔ 80` karışıklığına dikkat et:** Eğik arşiv el yazısında kolları uzayan `2` (*isnân*) `8` (*semâniye*) gibi görünebilir — ancak `8`'de (`لل`) sol alt tabandan sola taşan yatay kuyruk vardır, `2`'de yoktur. Keşîde altında basık/kısa yazılan `60` (*sittûn*) ise `80` (*semânûn*) gibi görünebilir — ancak `60`'ta üst-sol yatay kol belirgin biçimde uzun ve köşelidir (`egik-yazim-varyantlari.png`). `minhâ + el-bâkî = ana sayı` sağlamasında fark çıkarsa mutlaka `2 ↔ 8` ve `60 ↔ 80` testini yap!
 
 ### 3. ÇALIŞMA VE RAPORLAMA DÜZENİ
 - Kod çalıştırma aracın açıksa `siyakat.py` betiğini (`siyakat_parcala` ve `siyakat_coz`) mutlaka çalıştırarak kanonik gramer denetimi yap.

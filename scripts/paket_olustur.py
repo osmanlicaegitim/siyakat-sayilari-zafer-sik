@@ -39,6 +39,7 @@ DAHIL = [
     "assets/tablo/siyakat-tablosu-temel.png",
     "assets/tablo/siyakat-tablosu-buyuk.png",
     "assets/tablo/bitisik-ornekler.png",
+    "assets/tablo/egik-yazim-varyantlari.png",
     "assets/tablo/ornek_125125_mustakil.png",
     "assets/tablo/ornek_125125_bitisik.png",
 ]
@@ -48,6 +49,8 @@ def main() -> None:
     HEDEF.parent.mkdir(parents=True, exist_ok=True)
     dosyalar = [KOK / y for y in DAHIL if (KOK / y).exists()]
     dosyalar += sorted((KOK / "assets" / "sayilar").glob("*.png"))
+    if (KOK / "assets" / "arsiv-varyantlari").exists():
+        dosyalar += sorted((KOK / "assets" / "arsiv-varyantlari").glob("*.png"))
     with zipfile.ZipFile(HEDEF, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         for d in dosyalar:
             rel = d.relative_to(KOK).as_posix()

@@ -6,8 +6,9 @@
 > 1. `assets/tablo/siyakat-tablosu-temel.png` (base signs `1` – `900,000`)
 > 2. `assets/tablo/siyakat-tablosu-buyuk.png` (compound million/billion forms & *merre mie elf*)
 > 3. `assets/tablo/bitisik-ornekler.png` (standalone vs. joined archival forms)
-> 4. `data/isaretler.json` (101-glyph machine-readable catalog)
-> 5. `scripts/siyakat.py` *(when Code Interpreter / Python execution is enabled)*
+> 4. `assets/tablo/egik-yazim-varyantlari.png` (slanted archival variants: `2 ↔ 8` and `60 ↔ 80`)
+> 5. `data/isaretler.json` (101-glyph machine-readable catalog)
+> 6. `scripts/siyakat.py` *(when Code Interpreter / Python execution is enabled)*
 
 ---
 
@@ -43,6 +44,7 @@ Always enforce these 5 segmentation rules when reading manuscript images:
 3. **Do not split two-part single glyphs:** `20` and `20000` consist of a small right head (`ع/ء`) plus a left horizontal bowl. Never split them into `10 + 60` (two tens in one group is grammatically impossible).
 4. **Recognize joined compound forms:** `10 + merre mie elf` (`1,000,000`), `20 + merre mie elf` (`2,000,000`), etc. often appear joined in a single pen sweep (compare against `bitisik-ornekler.png` and `siyakat-tablosu-buyuk.png`).
 5. **Ignore terminal protective tails (*keşîde*):** Long horizontal extensions at the leftmost end prevent tampering and are not extra numerals.
+6. **Watch for slanted archival confusions (`2 ↔ 8` and `60 ↔ 80`):** In slanted/cursive archival hands, elongated `2` (*isnân*) can resemble `8` (*semâniye*), but `8` has a horizontal bottom tail protruding to the left whereas `2` does not. Compressed/short `60` (*sittûn*) under a horizontal bar can resemble `80` (*semânûn*), but `60` retains a distinctly longer top-left horizontal bar breaking sharply downward (`egik-yazim-varyantlari.png`). Always verify against *minhâ + el-bâkî = total* (*yekûn*) sums!
 
 ### 3. VERIFICATION & OUTPUT FORMAT
 - Whenever Python execution is available, run `siyakat.py` (`siyakat_coz` / `siyakat_parcala`) to validate canonical grammar.

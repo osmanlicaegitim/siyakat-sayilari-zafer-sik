@@ -23,10 +23,10 @@ Claude Code kullanıcıları beceriyi küresel olarak tek komutla ekleyebilir:
 
 ```bash
 # Windows (PowerShell)
-git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git "$HOME\.claude\skills\siyakat-sayilari-zafer-sik"
+git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git "$HOME\.claude\skills\siyakat-sayilari-zafer-sik"
 
 # macOS / Linux
-git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git ~/.claude/skills/siyakat-sayilari-zafer-sik
+git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git ~/.claude/skills/siyakat-sayilari-zafer-sik
 ```
 
 Ayrıca depo kökündeki **`CLAUDE.md`** sayesinde bu klasörde açılan her Claude Code oturumu beceriyi otomatik tanır.

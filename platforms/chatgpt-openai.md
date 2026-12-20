@@ -28,7 +28,7 @@ Bu depo **ChatGPT (Custom GPTs & Projects)**, **OpenAI Codex CLI / Web** ve **Op
 Depo kökünde **`AGENTS.md`** ve **`SKILL.md`** hazır bulunur.
 - Codex Skill olarak kurmak için:
   ```bash
-  git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git ~/.codex/skills/siyakat-sayilari-zafer-sik
+  git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git ~/.codex/skills/siyakat-sayilari-zafer-sik
   ```
 - Veya doğrudan bu depo dizininde Codex çalıştırdığınızda `AGENTS.md` otomatik okunur.
 

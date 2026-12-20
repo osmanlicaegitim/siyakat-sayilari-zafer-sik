@@ -75,13 +75,13 @@ Bu depo, önde gelen tüm yapay zekâ araçlarının yerel skill/ajan standartla
 
 ```bash
 # Google Gemini / Antigravity
-git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git ~/.gemini/skills/siyakat-sayilari-zafer-sik
+git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git ~/.gemini/skills/siyakat-sayilari-zafer-sik
 
 # Anthropic Claude Code
-git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git ~/.claude/skills/siyakat-sayilari-zafer-sik
+git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git ~/.claude/skills/siyakat-sayilari-zafer-sik
 
 # OpenAI Codex
-git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git ~/.codex/skills/siyakat-sayilari-zafer-sik
+git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git ~/.codex/skills/siyakat-sayilari-zafer-sik
 ```
 
 ---

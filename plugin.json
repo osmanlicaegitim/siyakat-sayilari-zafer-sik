@@ -5,8 +5,10 @@
   "version": "1.0.0",
   "author": {
     "name": "Zafer Şık (Osmanlıca Akademi)",
-    "url": "https://dergipark.org.tr/tr/pub/@zafersik"
+    "url": "https://github.com/osmanlicaegitim"
   },
+  "homepage": "https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik",
+  "repository": "https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Bu Osmanlı arşiv belgesindeki bitişik yazılmış siyakat rakamlarını sağdan sola bölütle ve yekûn sağlamasıyla çöz",

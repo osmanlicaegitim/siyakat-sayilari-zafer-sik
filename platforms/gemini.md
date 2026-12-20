@@ -13,10 +13,10 @@ Depoyu Antigravity veya Gemini beceri klasörünüze klonlayın:
 
 ```bash
 # Windows (PowerShell)
-git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git "$HOME\.gemini\skills\siyakat-sayilari-zafer-sik"
+git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git "$HOME\.gemini\skills\siyakat-sayilari-zafer-sik"
 
 # macOS / Linux
-git clone https://github.com/<KULLANICI_ADINIZ>/siyakat-sayilari-zafer-sik.git ~/.gemini/skills/siyakat-sayilari-zafer-sik
+git clone https://github.com/osmanlicaegitim/siyakat-sayilari-zafer-sik.git ~/.gemini/skills/siyakat-sayilari-zafer-sik
 ```
 
 Artık sohbette bir Osmanlı arşiv belgesi yükleyip *"Bu defterdeki siyakat rakamlarını çöz"* veya *"125.125 sayısını siyakatla göster"* dediğinizde Gemini otomatik olarak `SKILL.md`, `references/bitisik-yazim.md` ve `scripts/siyakat.py` araçlarını devreye alır.

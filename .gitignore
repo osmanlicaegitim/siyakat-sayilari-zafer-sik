@@ -1,0 +1,19 @@
+# Python / Node / Dart geçici dosyaları
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.dart_tool/
+build/
+
+# İşletim sistemi ve editör
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# Güvenlik (anahtar dosyaları asla eklenmez)
+*.jks
+*.keystore
+*.key
+.env

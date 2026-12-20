@@ -1,0 +1,44 @@
+{
+  "$comment": "OpenAI (ChatGPT / Responses API / Chat Completions) ve xAI Grok Function Calling için hazır araç şemaları. Arka uçta scripts/siyakat.py veya scripts/siyakat.js fonksiyonlarına bağlanır.",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "siyakat_yaz",
+        "description": "Pozitif bir tam sayıyı Zafer Şık algoritmasıyla Osmanlı Siyakat işaret dizisine (sağdan sola yazım sırasıyla), Türkçe okunuşuna ve görsel dosya yollarına çevirir.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "sayi": {
+              "type": "integer",
+              "description": "Siyakat rakamlarına çevrilecek pozitif tam sayı (1 ile 999999999999999 arası)."
+            }
+          },
+          "required": ["sayi"],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "siyakat_coz",
+        "description": "Osmanlı arşiv belgesinden sağdan sola okunan Siyakat işaret dizisini sayıya çözer ve grup içi sıra (YÜZ->BİR->ON) ile kanonik yazım denetimi yaparak bitişik yazım/bölütleme hatalarını uyarır.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "dizi": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Sağdan sola (ilk eleman en sağdaki işaret olacak şekilde) Siyakat işaret kodları listesi. Örn: ['100', '5', '20000', '100', '5', '20'] veya ['10', 'merremieelf']."
+            }
+          },
+          "required": ["dizi"],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

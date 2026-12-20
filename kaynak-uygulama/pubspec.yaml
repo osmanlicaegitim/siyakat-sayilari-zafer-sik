@@ -1,0 +1,39 @@
+name: siyakatsayilar
+description: Osmanlıca Akademi Siyakat Sayı Eğitimi
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: "^0.13.1"
+
+flutter:
+  uses-material-design: true
+
+  # Rakam resimlerinin bulunduğu klasör
+  assets:
+    - assets/sayilar/
+    - assets/zafer.jpg
+    - assets/logo.png
+
+  # Rika fontunuzu projeye dahil etmek için (assets/fonts/rika.ttf yolunda olmalı)
+  fonts:
+    - family: OsmanliRika
+      fonts:
+        - asset: assets/fonts/rika.ttf
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png" # Sizin logonuzun yolu
+  min_sdk_android: 21

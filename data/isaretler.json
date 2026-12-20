@@ -1,0 +1,1205 @@
+{
+  "baslik": "Siyakat Sayıları - Zafer Şık | İşaret (glif) kataloğu",
+  "yon": "Siyakat sağdan sola yazılır; dizilerde ilk eleman en sağdaki işarettir.",
+  "grup_ici_sira": "YÜZLER -> BİRLER -> ONLAR (ör. 125 = 100 + 5 + 20)",
+  "not": "Uygulamada işaretler müstakil (ayrı) gösterilir; arşivde çoğu zaman ince bir çizgiyle bitişik yazılır. Bkz. references/bitisik-yazim.md",
+  "isaretler": [
+    {
+      "isaret": "1",
+      "deger": 1,
+      "dosya": "assets/sayilar/1.png",
+      "sinif": "birler",
+      "okunus_tr": "Bir",
+      "kaynak_kelime": "vâhid",
+      "kaynak_kelime_ar": "واحد",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "2",
+      "deger": 2,
+      "dosya": "assets/sayilar/2.png",
+      "sinif": "birler",
+      "okunus_tr": "İki",
+      "kaynak_kelime": "isnân",
+      "kaynak_kelime_ar": "اثنان",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "3",
+      "deger": 3,
+      "dosya": "assets/sayilar/3.png",
+      "sinif": "birler",
+      "okunus_tr": "Üç",
+      "kaynak_kelime": "selâse",
+      "kaynak_kelime_ar": "ثلاثة",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "4",
+      "deger": 4,
+      "dosya": "assets/sayilar/4.png",
+      "sinif": "birler",
+      "okunus_tr": "Dört",
+      "kaynak_kelime": "erbaa",
+      "kaynak_kelime_ar": "أربعة",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "5",
+      "deger": 5,
+      "dosya": "assets/sayilar/5.png",
+      "sinif": "birler",
+      "okunus_tr": "Beş",
+      "kaynak_kelime": "hamse",
+      "kaynak_kelime_ar": "خمسة",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "6",
+      "deger": 6,
+      "dosya": "assets/sayilar/6.png",
+      "sinif": "birler",
+      "okunus_tr": "Altı",
+      "kaynak_kelime": "sitte",
+      "kaynak_kelime_ar": "ستة",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "7",
+      "deger": 7,
+      "dosya": "assets/sayilar/7.png",
+      "sinif": "birler",
+      "okunus_tr": "Yedi",
+      "kaynak_kelime": "seb'a",
+      "kaynak_kelime_ar": "سبعة",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "8",
+      "deger": 8,
+      "dosya": "assets/sayilar/8.png",
+      "sinif": "birler",
+      "okunus_tr": "Sekiz",
+      "kaynak_kelime": "semâniye",
+      "kaynak_kelime_ar": "ثمانية",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "9",
+      "deger": 9,
+      "dosya": "assets/sayilar/9.png",
+      "sinif": "birler",
+      "okunus_tr": "Dokuz",
+      "kaynak_kelime": "tis'a",
+      "kaynak_kelime_ar": "تسعة",
+      "gorev": "temel",
+      "grup_sirasi": 2
+    },
+    {
+      "isaret": "10",
+      "deger": 10,
+      "dosya": "assets/sayilar/10.png",
+      "sinif": "onlar",
+      "okunus_tr": "On",
+      "kaynak_kelime": "aşere",
+      "kaynak_kelime_ar": "عشرة",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "20",
+      "deger": 20,
+      "dosya": "assets/sayilar/20.png",
+      "sinif": "onlar",
+      "okunus_tr": "Yirmi",
+      "kaynak_kelime": "ışrûn",
+      "kaynak_kelime_ar": "عشرون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "30",
+      "deger": 30,
+      "dosya": "assets/sayilar/30.png",
+      "sinif": "onlar",
+      "okunus_tr": "Otuz",
+      "kaynak_kelime": "selâsûn",
+      "kaynak_kelime_ar": "ثلاثون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "40",
+      "deger": 40,
+      "dosya": "assets/sayilar/40.png",
+      "sinif": "onlar",
+      "okunus_tr": "Kırk",
+      "kaynak_kelime": "erbaûn",
+      "kaynak_kelime_ar": "أربعون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "50",
+      "deger": 50,
+      "dosya": "assets/sayilar/50.png",
+      "sinif": "onlar",
+      "okunus_tr": "Elli",
+      "kaynak_kelime": "hamsûn",
+      "kaynak_kelime_ar": "خمسون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "60",
+      "deger": 60,
+      "dosya": "assets/sayilar/60.png",
+      "sinif": "onlar",
+      "okunus_tr": "Altmış",
+      "kaynak_kelime": "sittûn",
+      "kaynak_kelime_ar": "ستون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "70",
+      "deger": 70,
+      "dosya": "assets/sayilar/70.png",
+      "sinif": "onlar",
+      "okunus_tr": "Yetmiş",
+      "kaynak_kelime": "seb'ûn",
+      "kaynak_kelime_ar": "سبعون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "80",
+      "deger": 80,
+      "dosya": "assets/sayilar/80.png",
+      "sinif": "onlar",
+      "okunus_tr": "Seksen",
+      "kaynak_kelime": "semânûn",
+      "kaynak_kelime_ar": "ثمانون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "90",
+      "deger": 90,
+      "dosya": "assets/sayilar/90.png",
+      "sinif": "onlar",
+      "okunus_tr": "Doksan",
+      "kaynak_kelime": "tis'ûn",
+      "kaynak_kelime_ar": "تسعون",
+      "gorev": "temel",
+      "grup_sirasi": 3
+    },
+    {
+      "isaret": "100",
+      "deger": 100,
+      "dosya": "assets/sayilar/100.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Yüz",
+      "kaynak_kelime": "mie",
+      "kaynak_kelime_ar": "مائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "200",
+      "deger": 200,
+      "dosya": "assets/sayilar/200.png",
+      "sinif": "yuzler",
+      "okunus_tr": "İki Yüz",
+      "kaynak_kelime": "mieteyn",
+      "kaynak_kelime_ar": "مائتين",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "300",
+      "deger": 300,
+      "dosya": "assets/sayilar/300.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Üç Yüz",
+      "kaynak_kelime": "selâse mie",
+      "kaynak_kelime_ar": "ثلاثمائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "400",
+      "deger": 400,
+      "dosya": "assets/sayilar/400.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Dört Yüz",
+      "kaynak_kelime": "erbaa mie",
+      "kaynak_kelime_ar": "أربعمائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "500",
+      "deger": 500,
+      "dosya": "assets/sayilar/500.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Beş Yüz",
+      "kaynak_kelime": "hams mie",
+      "kaynak_kelime_ar": "خمسمائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "600",
+      "deger": 600,
+      "dosya": "assets/sayilar/600.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Altı Yüz",
+      "kaynak_kelime": "sitt mie",
+      "kaynak_kelime_ar": "ستمائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "700",
+      "deger": 700,
+      "dosya": "assets/sayilar/700.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Yedi Yüz",
+      "kaynak_kelime": "seb' mie",
+      "kaynak_kelime_ar": "سبعمائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "800",
+      "deger": 800,
+      "dosya": "assets/sayilar/800.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Sekiz Yüz",
+      "kaynak_kelime": "semân mie",
+      "kaynak_kelime_ar": "ثمانمائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "900",
+      "deger": 900,
+      "dosya": "assets/sayilar/900.png",
+      "sinif": "yuzler",
+      "okunus_tr": "Dokuz Yüz",
+      "kaynak_kelime": "tis' mie",
+      "kaynak_kelime_ar": "تسعمائة",
+      "gorev": "temel",
+      "grup_sirasi": 1
+    },
+    {
+      "isaret": "1000",
+      "deger": 1000,
+      "dosya": "assets/sayilar/1000.png",
+      "sinif": "binler",
+      "okunus_tr": "Bin",
+      "gorev": "bin_formu",
+      "taban": 1,
+      "kaynak_kelime": "vâhid + elf",
+      "aciklama": "1 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "2000",
+      "deger": 2000,
+      "dosya": "assets/sayilar/2000.png",
+      "sinif": "binler",
+      "okunus_tr": "İki Bin",
+      "gorev": "bin_formu",
+      "taban": 2,
+      "kaynak_kelime": "isnân + elf",
+      "aciklama": "2 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "3000",
+      "deger": 3000,
+      "dosya": "assets/sayilar/3000.png",
+      "sinif": "binler",
+      "okunus_tr": "Üç Bin",
+      "gorev": "bin_formu",
+      "taban": 3,
+      "kaynak_kelime": "selâse + elf",
+      "aciklama": "3 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "4000",
+      "deger": 4000,
+      "dosya": "assets/sayilar/4000.png",
+      "sinif": "binler",
+      "okunus_tr": "Dört Bin",
+      "gorev": "bin_formu",
+      "taban": 4,
+      "kaynak_kelime": "erbaa + elf",
+      "aciklama": "4 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "5000",
+      "deger": 5000,
+      "dosya": "assets/sayilar/5000.png",
+      "sinif": "binler",
+      "okunus_tr": "Beş Bin",
+      "gorev": "bin_formu",
+      "taban": 5,
+      "kaynak_kelime": "hamse + elf",
+      "aciklama": "5 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "6000",
+      "deger": 6000,
+      "dosya": "assets/sayilar/6000.png",
+      "sinif": "binler",
+      "okunus_tr": "Altı Bin",
+      "gorev": "bin_formu",
+      "taban": 6,
+      "kaynak_kelime": "sitte + elf",
+      "aciklama": "6 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "7000",
+      "deger": 7000,
+      "dosya": "assets/sayilar/7000.png",
+      "sinif": "binler",
+      "okunus_tr": "Yedi Bin",
+      "gorev": "bin_formu",
+      "taban": 7,
+      "kaynak_kelime": "seb'a + elf",
+      "aciklama": "7 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "8000",
+      "deger": 8000,
+      "dosya": "assets/sayilar/8000.png",
+      "sinif": "binler",
+      "okunus_tr": "Sekiz Bin",
+      "gorev": "bin_formu",
+      "taban": 8,
+      "kaynak_kelime": "semâniye + elf",
+      "aciklama": "8 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "9000",
+      "deger": 9000,
+      "dosya": "assets/sayilar/9000.png",
+      "sinif": "binler",
+      "okunus_tr": "Dokuz Bin",
+      "gorev": "bin_formu",
+      "taban": 9,
+      "kaynak_kelime": "tis'a + elf",
+      "aciklama": "9 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "10000",
+      "deger": 10000,
+      "dosya": "assets/sayilar/10000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "On Bin",
+      "gorev": "bin_formu",
+      "taban": 10,
+      "kaynak_kelime": "aşere + elf",
+      "aciklama": "10 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "20000",
+      "deger": 20000,
+      "dosya": "assets/sayilar/20000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Yirmi Bin",
+      "gorev": "bin_formu",
+      "taban": 20,
+      "kaynak_kelime": "ışrûn + elf",
+      "aciklama": "20 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "30000",
+      "deger": 30000,
+      "dosya": "assets/sayilar/30000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Otuz Bin",
+      "gorev": "bin_formu",
+      "taban": 30,
+      "kaynak_kelime": "selâsûn + elf",
+      "aciklama": "30 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "40000",
+      "deger": 40000,
+      "dosya": "assets/sayilar/40000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Kırk Bin",
+      "gorev": "bin_formu",
+      "taban": 40,
+      "kaynak_kelime": "erbaûn + elf",
+      "aciklama": "40 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "50000",
+      "deger": 50000,
+      "dosya": "assets/sayilar/50000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Elli Bin",
+      "gorev": "bin_formu",
+      "taban": 50,
+      "kaynak_kelime": "hamsûn + elf",
+      "aciklama": "50 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "60000",
+      "deger": 60000,
+      "dosya": "assets/sayilar/60000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Altmış Bin",
+      "gorev": "bin_formu",
+      "taban": 60,
+      "kaynak_kelime": "sittûn + elf",
+      "aciklama": "60 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "70000",
+      "deger": 70000,
+      "dosya": "assets/sayilar/70000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Yetmiş Bin",
+      "gorev": "bin_formu",
+      "taban": 70,
+      "kaynak_kelime": "seb'ûn + elf",
+      "aciklama": "70 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "80000",
+      "deger": 80000,
+      "dosya": "assets/sayilar/80000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Seksen Bin",
+      "gorev": "bin_formu",
+      "taban": 80,
+      "kaynak_kelime": "semânûn + elf",
+      "aciklama": "80 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "90000",
+      "deger": 90000,
+      "dosya": "assets/sayilar/90000.png",
+      "sinif": "on_binler",
+      "okunus_tr": "Doksan Bin",
+      "gorev": "bin_formu",
+      "taban": 90,
+      "kaynak_kelime": "tis'ûn + elf",
+      "aciklama": "90 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "100000",
+      "deger": 100000,
+      "dosya": "assets/sayilar/100000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 100,
+      "kaynak_kelime": "mie + elf",
+      "aciklama": "100 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "200000",
+      "deger": 200000,
+      "dosya": "assets/sayilar/200000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "İki Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 200,
+      "kaynak_kelime": "mieteyn + elf",
+      "aciklama": "200 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "300000",
+      "deger": 300000,
+      "dosya": "assets/sayilar/300000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Üç Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 300,
+      "kaynak_kelime": "selâse mie + elf",
+      "aciklama": "300 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "400000",
+      "deger": 400000,
+      "dosya": "assets/sayilar/400000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Dört Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 400,
+      "kaynak_kelime": "erbaa mie + elf",
+      "aciklama": "400 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "500000",
+      "deger": 500000,
+      "dosya": "assets/sayilar/500000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Beş Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 500,
+      "kaynak_kelime": "hams mie + elf",
+      "aciklama": "500 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "600000",
+      "deger": 600000,
+      "dosya": "assets/sayilar/600000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Altı Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 600,
+      "kaynak_kelime": "sitt mie + elf",
+      "aciklama": "600 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "700000",
+      "deger": 700000,
+      "dosya": "assets/sayilar/700000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Yedi Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 700,
+      "kaynak_kelime": "seb' mie + elf",
+      "aciklama": "700 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "800000",
+      "deger": 800000,
+      "dosya": "assets/sayilar/800000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Sekiz Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 800,
+      "kaynak_kelime": "semân mie + elf",
+      "aciklama": "800 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "900000",
+      "deger": 900000,
+      "dosya": "assets/sayilar/900000.png",
+      "sinif": "yuz_binler",
+      "okunus_tr": "Dokuz Yüz Bin",
+      "gorev": "bin_formu",
+      "taban": 900,
+      "kaynak_kelime": "tis' mie + elf",
+      "aciklama": "900 işaretine 'elf' (bin) kuyruğu bitişmiş hâli. Bir grubun SON işareti olarak gelir ve o gruptaki önceki işaretlerle birlikte x1000 eder."
+    },
+    {
+      "isaret": "1000000",
+      "deger": 1000000,
+      "dosya": "assets/sayilar/1000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Bir Milyon",
+      "gorev": "bitisik_buyuk_form + buyuk_carpan_etiketi",
+      "bilesim": [
+        "10",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 10 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir. Ayrıca >= 100 milyar sayılarda kendisinden önceki kesimin tamamını x1.000.000 ile çarpan etiket olarak kullanılır."
+    },
+    {
+      "isaret": "2000000",
+      "deger": 2000000,
+      "dosya": "assets/sayilar/2000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "İki Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "20",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 20 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "3000000",
+      "deger": 3000000,
+      "dosya": "assets/sayilar/3000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Üç Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "30",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 30 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "4000000",
+      "deger": 4000000,
+      "dosya": "assets/sayilar/4000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Dört Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "40",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 40 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "5000000",
+      "deger": 5000000,
+      "dosya": "assets/sayilar/5000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Beş Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "50",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 50 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "6000000",
+      "deger": 6000000,
+      "dosya": "assets/sayilar/6000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Altı Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "60",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 60 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "7000000",
+      "deger": 7000000,
+      "dosya": "assets/sayilar/7000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Yedi Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "70",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 70 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "8000000",
+      "deger": 8000000,
+      "dosya": "assets/sayilar/8000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Sekiz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "80",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 80 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "9000000",
+      "deger": 9000000,
+      "dosya": "assets/sayilar/9000000.png",
+      "sinif": "milyonlar",
+      "okunus_tr": "Dokuz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "90",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 90 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "10000000",
+      "deger": 10000000,
+      "dosya": "assets/sayilar/10000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "On Milyon",
+      "gorev": "bitisik_buyuk_form + buyuk_carpan_etiketi",
+      "bilesim": [
+        "100",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 100 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir. Ayrıca >= 100 milyar sayılarda kendisinden önceki kesimin tamamını x10.000.000 ile çarpan etiket olarak kullanılır."
+    },
+    {
+      "isaret": "20000000",
+      "deger": 20000000,
+      "dosya": "assets/sayilar/20000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Yirmi Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "200",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 200 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "30000000",
+      "deger": 30000000,
+      "dosya": "assets/sayilar/30000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Otuz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "300",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 300 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "40000000",
+      "deger": 40000000,
+      "dosya": "assets/sayilar/40000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Kırk Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "400",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 400 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "50000000",
+      "deger": 50000000,
+      "dosya": "assets/sayilar/50000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Elli Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "500",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 500 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "60000000",
+      "deger": 60000000,
+      "dosya": "assets/sayilar/60000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Altmış Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "600",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 600 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "70000000",
+      "deger": 70000000,
+      "dosya": "assets/sayilar/70000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Yetmiş Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "700",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 700 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "80000000",
+      "deger": 80000000,
+      "dosya": "assets/sayilar/80000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Seksen Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "800",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 800 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "90000000",
+      "deger": 90000000,
+      "dosya": "assets/sayilar/90000000.png",
+      "sinif": "on_milyonlar",
+      "okunus_tr": "Doksan Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "900",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 900 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "100000000",
+      "deger": 100000000,
+      "dosya": "assets/sayilar/100000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Yüz Milyon",
+      "gorev": "bitisik_buyuk_form + buyuk_carpan_etiketi",
+      "bilesim": [
+        "1000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 1000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir. Ayrıca >= 100 milyar sayılarda kendisinden önceki kesimin tamamını x100.000.000 ile çarpan etiket olarak kullanılır."
+    },
+    {
+      "isaret": "200000000",
+      "deger": 200000000,
+      "dosya": "assets/sayilar/200000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "İki Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "2000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 2000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "300000000",
+      "deger": 300000000,
+      "dosya": "assets/sayilar/300000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Üç Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "3000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 3000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "400000000",
+      "deger": 400000000,
+      "dosya": "assets/sayilar/400000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Dört Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "4000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 4000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "500000000",
+      "deger": 500000000,
+      "dosya": "assets/sayilar/500000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Beş Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "5000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 5000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "600000000",
+      "deger": 600000000,
+      "dosya": "assets/sayilar/600000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Altı Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "6000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 6000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "700000000",
+      "deger": 700000000,
+      "dosya": "assets/sayilar/700000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Yedi Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "7000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 7000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "800000000",
+      "deger": 800000000,
+      "dosya": "assets/sayilar/800000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Sekiz Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "8000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 8000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "900000000",
+      "deger": 900000000,
+      "dosya": "assets/sayilar/900000000.png",
+      "sinif": "yuz_milyonlar",
+      "okunus_tr": "Dokuz Yüz Milyon",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "9000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 9000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "1000000000",
+      "deger": 1000000000,
+      "dosya": "assets/sayilar/1000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Bir Milyar",
+      "gorev": "bitisik_buyuk_form + buyuk_carpan_etiketi",
+      "bilesim": [
+        "10000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 10000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir. Ayrıca >= 100 milyar sayılarda kendisinden önceki kesimin tamamını x1.000.000.000 ile çarpan etiket olarak kullanılır."
+    },
+    {
+      "isaret": "2000000000",
+      "deger": 2000000000,
+      "dosya": "assets/sayilar/2000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "İki Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "20000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 20000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "3000000000",
+      "deger": 3000000000,
+      "dosya": "assets/sayilar/3000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Üç Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "30000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 30000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "4000000000",
+      "deger": 4000000000,
+      "dosya": "assets/sayilar/4000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Dört Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "40000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 40000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "5000000000",
+      "deger": 5000000000,
+      "dosya": "assets/sayilar/5000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Beş Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "50000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 50000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "6000000000",
+      "deger": 6000000000,
+      "dosya": "assets/sayilar/6000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Altı Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "60000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 60000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "7000000000",
+      "deger": 7000000000,
+      "dosya": "assets/sayilar/7000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Yedi Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "70000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 70000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "8000000000",
+      "deger": 8000000000,
+      "dosya": "assets/sayilar/8000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Sekiz Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "80000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 80000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "9000000000",
+      "deger": 9000000000,
+      "dosya": "assets/sayilar/9000000000.png",
+      "sinif": "milyarlar",
+      "okunus_tr": "Dokuz Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "90000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 90000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "10000000000",
+      "deger": 10000000000,
+      "dosya": "assets/sayilar/10000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "On Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "100000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 100000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "20000000000",
+      "deger": 20000000000,
+      "dosya": "assets/sayilar/20000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Yirmi Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "200000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 200000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "30000000000",
+      "deger": 30000000000,
+      "dosya": "assets/sayilar/30000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Otuz Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "300000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 300000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "40000000000",
+      "deger": 40000000000,
+      "dosya": "assets/sayilar/40000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Kırk Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "400000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 400000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "50000000000",
+      "deger": 50000000000,
+      "dosya": "assets/sayilar/50000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Elli Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "500000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 500000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "60000000000",
+      "deger": 60000000000,
+      "dosya": "assets/sayilar/60000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Altmış Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "600000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 600000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "70000000000",
+      "deger": 70000000000,
+      "dosya": "assets/sayilar/70000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Yetmiş Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "700000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 700000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "80000000000",
+      "deger": 80000000000,
+      "dosya": "assets/sayilar/80000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Seksen Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "800000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 800000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "90000000000",
+      "deger": 90000000000,
+      "dosya": "assets/sayilar/90000000000.png",
+      "sinif": "on_milyarlar",
+      "okunus_tr": "Doksan Milyar",
+      "gorev": "bitisik_buyuk_form",
+      "bilesim": [
+        "900000",
+        "merremieelf"
+      ],
+      "aciklama": "Bu görsel, uygulamada müstakil yazılan 900000 + merremieelf dizisinin arşivdeki gibi BİTİŞİK yazılmış hâlidir."
+    },
+    {
+      "isaret": "merremieelf",
+      "deger": 100000,
+      "dosya": "assets/sayilar/merremieelf.png",
+      "sinif": "carpan",
+      "okunus_tr": "merre mie elf (yüz bin kere)",
+      "gorev": "carpan",
+      "aciklama": "1.000.000 - 99.999.999.999 arası sayılarda, kendisinden önceki kesimin TAMAMINI (binler dahil) x100.000 eder. Ör: 10 + merre mie elf = 1.000.000."
+    },
+    {
+      "isaret": "4_alt",
+      "deger": 4,
+      "dosya": "assets/sayilar/4_alt.png",
+      "sinif": "birler",
+      "okunus_tr": "Dört",
+      "gorev": "varyant",
+      "aciklama": "4 rakamının arşivde görülen alternatif yazımı (uygulamadaki '4 a.png')."
+    }
+  ]
+}

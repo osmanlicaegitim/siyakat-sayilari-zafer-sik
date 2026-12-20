@@ -1,0 +1,16 @@
+{
+  "name": "siyakat-sayilari-zafer-sik",
+  "displayName": "Siyakat Sayıları – Zafer Şık",
+  "description": "Osmanlı arşiv belgelerindeki (maliye, tahrir, muhasebe, vakıf, tereke, rûznâmçe defterleri) Siyakat rakamlarını Zafer Şık algoritmasıyla okuma, ufak çizgiyle bitişik yazılan rakamları bölütleme, sayıdan siyakata çevirme ve 101 görsel işaretle doğrulama becerisi.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Zafer Şık (Osmanlıca Akademi)",
+    "url": "https://dergipark.org.tr/tr/pub/@zafersik"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Bu Osmanlı arşiv belgesindeki bitişik yazılmış siyakat rakamlarını sağdan sola bölütle ve yekûn sağlamasıyla çöz",
+    "125.125 sayısını Siyakat rakamlarıyla sağdan sola yaz ve görsel olarak çiz",
+    "Siyakat sayılarında merre mie elf çarpanı ve arşivde ufak çizgiyle bitişik yazım kurallarını örneklerle açıkla"
+  ]
+}

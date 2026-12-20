@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="22" fill="#5e0b15"/>
+  <rect x="8" y="8" width="112" height="112" rx="16" fill="none" stroke="#d4af37" stroke-width="3"/>
+  <!-- Siyakat mie (100) + elf stilize hat çizgisi -->
+  <path d="M92 34 L96 82 C97 91 88 94 84 87 C80 81 87 75 93 80 M66 36 L68 84 C68 90 58 92 40 90 C31 89 29 82 35 76"
+        fill="none" stroke="#f4e8d3" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="26" y1="102" x2="102" y2="102" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

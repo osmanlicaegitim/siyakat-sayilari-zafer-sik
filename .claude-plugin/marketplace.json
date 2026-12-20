@@ -1,0 +1,13 @@
+{
+  "name": "siyakat-sayilari-zafer-sik",
+  "owner": {
+    "name": "Zafer Şık (Osmanlıca Akademi)"
+  },
+  "plugins": [
+    {
+      "name": "siyakat-sayilari-zafer-sik",
+      "source": "./",
+      "description": "Osmanlı arşivlerindeki Siyakat rakamları çözüm algoritması, bitişik yazım bölütleme rehberi ve 101 görselli veri seti (Zafer Şık)."
+    }
+  ]
+}
